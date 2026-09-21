@@ -45,6 +45,23 @@ h3 {
     cursor: pointer;
 }
 
+.text-container {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+}
+
+.flor {
+    width: 40px;
+}
+
+.flor-especial {
+    width: 40px;
+    transform: scaleX(-1);
+}
+
 .modal {
     display: none;
     position: fixed;
